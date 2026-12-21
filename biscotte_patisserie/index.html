@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff3df">
+  <meta name="description" content="Une aventure gourmande et éducative avec Biscotte le petit renard pâtissier.">
+  <title>La Pâtisserie de Biscotte</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-wash" aria-hidden="true"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" id="brandHome" aria-label="Retour à l'accueil">
+        <span class="brand-mark">🥐</span>
+        <span><strong>La Pâtisserie</strong><small>de Biscotte</small></span>
+      </button>
+      <div class="topbar-right">
+        <div class="stat-pill" title="Tes étoiles"><span>⭐</span><strong id="scoreValue">0</strong></div>
+        <div class="stat-pill progress-pill"><span>🍓</span><strong id="progressValue">0 / 7</strong></div>
+        <button class="icon-button" id="journalButton" aria-label="Ouvrir le carnet de recettes" title="Carnet de recettes">📖</button>
+        <button class="icon-button" id="soundButton" aria-label="Activer ou couper la voix" title="Voix française">🔊</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="screen active" id="homeScreen" aria-labelledby="homeTitle">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <span class="eyebrow">UNE AVENTURE GOURMANDE</span>
+            <h1 id="homeTitle">La Pâtisserie<br><em>de Biscotte</em></h1>
+            <p class="hero-lead">La grande fête approche ! Aide Biscotte à préparer une délicieuse surprise pour tous ses amis.</p>
+            <div class="hero-chips"><span>🍓 7 ateliers</span><span>🎧 Écoute et découvre</span><span>🏅 Un diplôme à la fin</span></div>
+            <button class="primary-button" id="startButton">Commencer l'aventure <span>→</span></button>
+            <p class="tiny-note">Une aventure à ton rythme. Amuse-toi bien !</p>
+          </div>
+          <div class="hero-art">
+            <div class="sun-stamp">BON<br>APPÉTIT !</div>
+            <div class="hero-spark spark-one">✦</div><div class="hero-spark spark-two">✧</div>
+            <img class="hero-shop" src="assets/boutique.png" alt="La petite pâtisserie de Biscotte, décorée de fleurs">
+            <img class="hero-fox" src="assets/biscotte.png" alt="Biscotte, un petit renard pâtissier souriant">
+            <div class="hero-caption"><span>Bonjour !</span> Je suis Biscotte !</div>
+          </div>
+        </div>
+        <div class="welcome-strip">
+          <div class="welcome-icon">🧁</div>
+          <div><strong>Prêt·e à devenir un petit chef ?</strong><p>Explore les ateliers, écoute les consignes et réussis les défis pour ouvrir la pâtisserie !</p></div>
+          <div class="welcome-decoration">✿ ✿ ✿</div>
+        </div>
+      </section>
+
+      <section class="screen" id="mapScreen" aria-labelledby="mapTitle">
+        <div class="section-heading">
+          <div><span class="eyebrow">TON CARNET D'AVENTURE</span><h2 id="mapTitle">Le chemin gourmand</h2><p>Chaque atelier réussi te rapproche de la grande fête !</p></div>
+          <button class="soft-button" id="mapHomeButton">← Accueil</button>
+        </div>
+        <div class="map-board" aria-label="Carte illustrée du village de Biscotte">
+          <img class="map-world" src="assets/map-world.webp" alt="Le village gourmand de Biscotte : le garde-manger, le marché, la cuisine, le moulin, le four et la fête du gâteau.">
+          <div class="map-nodes" id="mapNodes"></div>
+        </div>
+      </section>
+
+      <section class="screen" id="gameScreen" aria-labelledby="taskTitle">
+        <div class="game-topline">
+          <button class="soft-button" id="backToMap">← La carte</button>
+          <div class="stage-progress"><span id="stageCounter">ATELIER 1 / 7</span><div class="progress-track"><i id="stageProgressFill"></i></div></div>
+          <div class="stage-stars" id="stageStars">☆ ☆ ☆</div>
+        </div>
+        <div class="task-heading">
+          <div><span class="eyebrow" id="taskKicker">ATELIER GOURMAND</span><h2 id="taskTitle">Les trésors du garde-manger</h2><p id="taskSubtitle">Trouve les bons ingrédients.</p></div>
+          <div class="task-stamp" id="taskStamp">🍓</div>
+        </div>
+        <div class="biscotte-talk">
+          <img src="assets/biscotte.png" alt="Biscotte le renard pâtissier">
+          <div class="speech-card"><span class="speech-name">Biscotte</span><p id="biscotteLine">Bonjour, petit chef ! On commence ?</p></div>
+          <button class="listen-button" id="listenButton" aria-label="Écouter Biscotte" title="Écouter la consigne">🔊<span>Écouter</span></button>
+        </div>
+        <div class="task-card" id="taskContent" aria-live="polite"></div>
+        <div class="task-bottom" id="taskBottom">
+          <button class="soft-button" id="hintButton">💡 Un indice</button>
+          <span class="task-feedback" id="taskFeedback" role="status"></span>
+          <button class="primary-button compact" id="taskActionButton" disabled>Vérifier <span>→</span></button>
+        </div>
+      </section>
+
+      <section class="screen" id="finalScreen" aria-labelledby="finalTitle">
+        <div class="final-card">
+          <div class="confetti confetti-a">✦</div><div class="confetti confetti-b">✿</div><div class="confetti confetti-c">✧</div>
+          <span class="eyebrow">MISSION ACCOMPLIE</span>
+          <h2 id="finalTitle">Bravo, petit chef !</h2>
+          <p class="final-lead">Grâce à toi, la fête de la pâtisserie est prête. Biscotte est très fier de toi !</p>
+          <img class="final-cake" src="assets/gateau-fete.png" alt="Un grand gâteau de fête aux fruits rouges et aux bougies">
+          <div class="diploma" id="diploma">
+            <div class="diploma-inner">
+              <div class="diploma-flourish">✿ ✦ ✿</div>
+              <div class="diploma-label">DIPLÔME DE PETIT CHEF</div>
+              <h3>La Pâtisserie de Biscotte</h3>
+              <p>est fière de remettre ce diplôme à</p>
+              <div class="name-line" contenteditable="true" role="textbox" aria-label="Écris ton prénom ici" spellcheck="false">Mon petit chef</div>
+              <p>pour avoir réussi les sept ateliers gourmands !</p>
+              <div class="diploma-medal">🏅</div>
+              <div class="diploma-foot"><span>⭐ <b id="finalScore">0</b> étoiles</span><span>🍓 7 ateliers réussis</span></div>
+              <div class="diploma-sign">Biscotte <small>Chef pâtissier</small></div>
+            </div>
+          </div>
+          <div class="final-actions"><button class="primary-button" id="printButton">🖨️ Imprimer mon diplôme</button><button class="soft-button" id="replayButton">↻ Rejouer l'aventure</button></div>
+        </div>
+      </section>
+    </main>
+    <footer class="page-footer"><span>Fait avec amour et une pincée de farine</span><span>✿</span><span>La Pâtisserie de Biscotte</span></footer>
+  </div>
+
+  <div class="modal-backdrop" id="journalModal" hidden>
+    <section class="journal-panel" role="dialog" aria-modal="true" aria-labelledby="journalTitle">
+      <button class="modal-close" id="closeJournal" aria-label="Fermer le carnet">×</button>
+      <span class="eyebrow">TES PROGRÈS</span>
+      <h2 id="journalTitle">Le carnet de recettes</h2>
+      <p class="journal-intro">Garde une trace de tous tes petits succès !</p>
+      <div class="journal-stats" id="journalStats"></div>
+      <div class="journal-list" id="journalList"></div>
+      <button class="soft-button full-width" id="journalBack">Retour à l'aventure</button>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

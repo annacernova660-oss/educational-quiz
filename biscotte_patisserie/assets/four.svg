@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<defs>
+ <linearGradient id="cream" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#fff8e5"/><stop offset="1" stop-color="#e7c99c"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#ffe99a"/><stop offset="1" stop-color="#e9a83d"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#ff9a79"/><stop offset="1" stop-color="#c8444a"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#c8e2ed"/><stop offset="1" stop-color="#75a8bd"/></linearGradient>
+</defs><ellipse cx="64" cy="110" rx="43" ry="6" fill="#8f6847" opacity=".12"/><rect x="19" y="14" width="90" height="92" rx="13" fill="#d58c64" stroke="#8a573e" stroke-width="4"/><rect x="29" y="39" width="70" height="52" rx="8" fill="#6f5042" stroke="#8a573e" stroke-width="4"/><rect x="38" y="48" width="52" height="34" rx="5" fill="#f5bd75" stroke="#bb8050" stroke-width="3"/><path d="M49 75 Q57 59 64 72 Q72 57 80 75" fill="none" stroke="#d96d45" stroke-width="4" stroke-linecap="round"/><circle cx="42" cy="26" r="4" fill="#fff0bd"/><circle cx="61" cy="26" r="4" fill="#fff0bd"/><circle cx="80" cy="26" r="4" fill="#fff0bd"/></svg>

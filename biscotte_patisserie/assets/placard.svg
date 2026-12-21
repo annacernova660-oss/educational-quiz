@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<defs>
+ <linearGradient id="cream" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#fff8e5"/><stop offset="1" stop-color="#e7c99c"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#ffe99a"/><stop offset="1" stop-color="#e9a83d"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#ff9a79"/><stop offset="1" stop-color="#c8444a"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#c8e2ed"/><stop offset="1" stop-color="#75a8bd"/></linearGradient>
+</defs><ellipse cx="64" cy="112" rx="43" ry="6" fill="#8f6847" opacity=".12"/><rect x="15" y="27" width="98" height="76" rx="7" fill="#b98051" stroke="#805238" stroke-width="4"/><rect x="24" y="37" width="80" height="24" rx="3" fill="#e0b57c" stroke="#805238" stroke-width="3"/><rect x="24" y="69" width="80" height="25" rx="3" fill="#d9a66d" stroke="#805238" stroke-width="3"/><circle cx="64" cy="50" r="3" fill="#805238"/><circle cx="64" cy="82" r="3" fill="#805238"/></svg>

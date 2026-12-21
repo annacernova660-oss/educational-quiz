@@ -1,0 +1,11 @@
+LA PÂTISSERIE DE BISCOTTE — VERSION ILLUSTRÉE
+
+Démarrage
+1. Décompressez l’archive.
+2. Ouvrez index.html dans un navigateur récent.
+3. Cliquez sur « Commencer l’aventure ».
+
+Le jeu contient sept ateliers interactifs, une carte illustrée, des scènes d’activité, les réponses, les indices, le carnet de progression et un diplôme imprimable.
+Toute l’interface et tout le contenu pédagogique sont en français. La lecture vocale utilise la synthèse vocale du navigateur avec une voix fr-FR si elle est disponible sur l’appareil.
+
+Les progrès sont conservés localement dans le navigateur.

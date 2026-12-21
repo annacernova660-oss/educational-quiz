@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<defs>
+ <linearGradient id="cream" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#fff8e5"/><stop offset="1" stop-color="#e7c99c"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#ffe99a"/><stop offset="1" stop-color="#e9a83d"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#ff9a79"/><stop offset="1" stop-color="#c8444a"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#c8e2ed"/><stop offset="1" stop-color="#75a8bd"/></linearGradient>
+</defs><ellipse cx="64" cy="106" rx="38" ry="7" fill="#8f6847" opacity=".14"/><path d="M27 28 L101 36 L96 100 L22 91Z" fill="#8a4f37" stroke="#613d30" stroke-width="4"/><path d="M34 36 L94 42 L90 90 L29 84Z" fill="#b66d48" stroke="#744633" stroke-width="3"/><path d="M36 40 L91 46 L89 58 L35 52Z M34 61 L90 67 L89 79 L32 73Z" fill="#d18a5d" stroke="#744633" stroke-width="2"/><path d="M52 38 L49 88 M72 41 L69 90" stroke="#744633" stroke-width="3"/><path d="M39 42 L54 44" stroke="#f2c39a" stroke-width="4" stroke-linecap="round"/></svg>
